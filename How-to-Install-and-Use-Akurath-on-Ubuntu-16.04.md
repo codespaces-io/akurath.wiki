@@ -142,8 +142,8 @@ Akurath is running at http://localhost:8000
 
 Akurath console is accessible on your machine's IP with port 8000. Just visit the IP on your browser to see Akurath in action.
 
-![email](images/email.jpg)
+![email](https://github.com/codespaces-io/akurath/blob/master/Docs/images/email.jpg)
 
 Enter your e-mail and you are ready to use Akurath IDE!
 
-![landing](images/landing.jpg)
+![Landing](https://github.com/codespaces-io/akurath/blob/master/Docs/images/landing.jpg)
