@@ -62,7 +62,7 @@ Now we are going to install the latest and greatest version of Akurath.
 First, we have to clone the Akurath repository.
 
 ```
-git clone https://gitlab.com/codespaces/akurath.git
+git clone https://github.com/codespaces-io/akurath.git
 ```
 
 After that, we need to install Grunt. Grunt is basically a Javascript Task runner. You can fine more information about Grunt on [this link](https://www.npmjs.com/package/grunt).
