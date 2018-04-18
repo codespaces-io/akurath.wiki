@@ -28,7 +28,7 @@ As mentioned earlier, Akurath is a Node based application. So Install NodeJS.
 
 ```
 curl -sL https://deb.nodesource.com/setup | sudo bash
-sudo apt-get install -y nodejs
+sudo apt-get install -y nodejs npm
 ```
 
 ## Step 3 - Install Akurath
